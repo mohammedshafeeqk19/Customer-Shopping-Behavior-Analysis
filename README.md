@@ -47,7 +47,7 @@ The goal is to transform raw shopping data into meaningful insights that support
 - Payment method analysis
 - Product category comparison
 - Monthly sales trend analysis
-- <img width="1321" height="735" alt="Screenshot 2026-12-01 123006" src="https://github.com/user-attachments/assets/f7eb28d9-6ceb-4a00-b9f7-7d99a27cdf00" />
+<img width="1321" height="735" alt="Screenshot 2026-12-01 123006" src="https://github.com/user-attachments/assets/f7eb28d9-6ceb-4a00-b9f7-7d99a27cdf00" />
 <img width="1316" height="737" alt="Screenshot 2026-12-01 123027" src="https://github.com/user-attachments/assets/45ef80dc-d60e-4ccd-b2fb-c7883c7c45ca" />
 
 💡 Key Insights
